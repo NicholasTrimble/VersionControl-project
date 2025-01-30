@@ -1,0 +1,3 @@
+A Merge conflict was created through multiple IDs conflicting. Fixed the issue by only keeping the newest Student ID.
+
+I changed three HTML documents. In the Contacts document I edited the placeholders to change how they ask the users for input. In the Services document i centered the heading and paragraph text. In the Vision document i also centered the Header but i also added bold to it and the paragraph text font.
